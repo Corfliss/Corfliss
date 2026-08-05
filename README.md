@@ -1,5 +1,5 @@
 ### Halo
-Name's Dito, AKA Corfliss, legit human. Yes I am That One Programmer from Welehnesia
+Name's Dito, AKA Corfliss, legit human. Yes I am That One Programmer from Welehnesia.
 
 
 What I do with my GitHub:
